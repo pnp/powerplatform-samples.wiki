@@ -31,7 +31,7 @@ Please note that you will now find all source code files in that new folder. You
 
 ## Create the folder structure
 
-In the `templates` folder ([link](../templates)), you can find a `sample-template` folder, which you can copy to the `samples` folder and update with the name of your sample.
+In the `templates` folder ([link](../main/templates)), you can find a `sample-template` folder, which you can copy to the `samples` folder and update with the name of your sample.
 
 The sample folder should contain the following folder structure:
 
