@@ -69,7 +69,7 @@ Make sure to include the screenshots you created in the `README.md` file. You sh
 
 Well done! Now you can submit these source code files as a sample. Please, use the following steps:
 
-* Fork the [PnP PowerApps repository](https://github.com/pnp/powerapps-samples)
+* Fork the [PnP PowerApps repository](https://github.com/pnp/powerplatform-samples)
 * commit your files
 * Pull Request using by filling out the PR template
 
